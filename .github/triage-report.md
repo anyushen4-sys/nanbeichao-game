@@ -1,6 +1,6 @@
 # Daily Triage Report
 
-**Generated:** 2026-12-07T22:17:54Z
+**Generated:** 2026-12-08T21:00:59Z
 
 ## 1. High-Priority Items (act on these)
 
@@ -16,5 +16,5 @@
 
 ## 4. State Updates
 
-- Latest commit: e3ecced | chore: daily triage report 2026-12-04 | 2026-12-04T17:33:12Z
-- Next triage: 2026-12-08T22:17:54Z
+- Latest commit: 4930c89 | chore: daily triage report 2026-12-07 | 2026-12-07T22:17:54Z
+- Next triage: 2026-12-09T21:00:59Z
